@@ -1,7 +1,7 @@
 site_name: Learn Marathi
 site_description: A comprehensive Marathi textbook for English speakers
 site_author: Marathi Textbook Project
-site_url: https://yourusername.github.io/MarathiTextbook/
+site_url: https://triton11.github.io/Marathi-for-English-Speakers-Textbook/
 
 # Documentation directory
 docs_dir: textbook
@@ -143,7 +143,7 @@ validation:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/yourusername/MarathiTextbook
+      link: https://github.com/triton11/Marathi-for-English-Speakers-Textbook
   
   generator: false
 
