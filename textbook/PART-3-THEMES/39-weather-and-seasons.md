@@ -8,65 +8,55 @@ This chapter covers vocabulary and phrases for discussing weather conditions and
 
 ## Seasons and Weather (Lesson 16)
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| Seasons and Weather | r̥tū āṇi havāmāna | ऋतू आणि हवामान |
-| These are the seasons: | hē r̥tū āhēta. | हे ऋतू आहेत. |
-| Spring, summer, | Vasanta, unhāḷā, | वसंत, उन्हाळा, |
-| autumn and winter. | śarada āṇi hivāḷā. | शरद आणि हिवाळा. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-0302.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| Seasons and Weather | r̥tū āṇi havāmāna | ऋतू आणि हवामान | [▶](../audio/book2-MR-SOUND-0302.mp3) |
+| These are the seasons: | hē r̥tū āhēta. | हे ऋतू आहेत. | [▶](../audio/book2-MR-SOUND-0303.mp3) |
+| Spring, summer, | Vasanta, unhāḷā, | वसंत, उन्हाळा, | [▶](../audio/book2-MR-SOUND-0304.mp3) |
+| autumn and winter. | śarada āṇi hivāḷā. | शरद आणि हिवाळा. | [▶](../audio/book2-MR-SOUND-0305.mp3) |
 
 ---
 
 ## Summer
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| The summer is warm. | Unhāḷyāta havā ūbadāra asatē. | उन्हाळ्यात हवा ऊबदार असते. |
-| The sun shines in summer. | Unhāḷyāta sūrya taḷapatō. | उन्हाळ्यात सूर्य तळपतो. |
-| We like to go for a walk in summer. | Āmhālā ūbadāra havēta phirāyalā jāyalā āvaḍatē. | आम्हाला ऊबदार हवेत फिरायला जायला आवडते. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-0306.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| The summer is warm. | Unhāḷyāta havā ūbadāra asatē. | उन्हाळ्यात हवा ऊबदार असते. | [▶](../audio/book2-MR-SOUND-0306.mp3) |
+| The sun shines in summer. | Unhāḷyāta sūrya taḷapatō. | उन्हाळ्यात सूर्य तळपतो. | [▶](../audio/book2-MR-SOUND-0307.mp3) |
+| We like to go for a walk in summer. | Āmhālā ūbadāra havēta phirāyalā jāyalā āvaḍatē. | आम्हाला ऊबदार हवेत फिरायला जायला आवडते. | [▶](../audio/book2-MR-SOUND-0308.mp3) |
 
 ---
 
 ## Winter
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| The winter is cold. | Hivāḷyāta havā thaṇḍagāra asatē. | हिवाळ्यात हवा थंडगार असते. |
-| It snows or rains in winter. | Hivāḷyāta barpha kinvā pā'ūsa paḍatō. | हिवाळ्यात बर्फ किंवा पाऊस पडतो. |
-| We like to stay home in winter. | Āmhālā hivāḷyāta gharāta rāhaṇē āvaḍatē. | आम्हाला हिवाळ्यात घरात राहणे आवडते. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-0309.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| The winter is cold. | Hivāḷyāta havā thaṇḍagāra asatē. | हिवाळ्यात हवा थंडगार असते. | [▶](../audio/book2-MR-SOUND-0309.mp3) |
+| It snows or rains in winter. | Hivāḷyāta barpha kinvā pā'ūsa paḍatō. | हिवाळ्यात बर्फ किंवा पाऊस पडतो. | [▶](../audio/book2-MR-SOUND-0310.mp3) |
+| We like to stay home in winter. | Āmhālā hivāḷyāta gharāta rāhaṇē āvaḍatē. | आम्हाला हिवाळ्यात घरात राहणे आवडते. | [▶](../audio/book2-MR-SOUND-0311.mp3) |
 
 ---
 
 ## Weather Conditions
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| It is cold. | Thaṇḍa āhē. | थंड आहे. |
-| It is raining. | Pā'ūsa paḍata āhē. | पाऊस पडत आहे. |
-| It is windy. | Vārā suṭalā āhē. | वारा सुटला आहे. |
-| It is warm. | Havēta uṣmā āhē. | हवेत उष्मा आहे. |
-| It is sunny. | Una āhē. | उन आहे. |
-| It is pleasant. | Āl'hādadāyaka havā āhē. | आल्हाददायक हवा आहे. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-0312.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| It is cold. | Thaṇḍa āhē. | थंड आहे. | [▶](../audio/book2-MR-SOUND-0312.mp3) |
+| It is raining. | Pā'ūsa paḍata āhē. | पाऊस पडत आहे. | [▶](../audio/book2-MR-SOUND-0313.mp3) |
+| It is windy. | Vārā suṭalā āhē. | वारा सुटला आहे. | [▶](../audio/book2-MR-SOUND-0314.mp3) |
+| It is warm. | Havēta uṣmā āhē. | हवेत उष्मा आहे. | [▶](../audio/book2-MR-SOUND-0315.mp3) |
+| It is sunny. | Una āhē. | उन आहे. | [▶](../audio/book2-MR-SOUND-0316.mp3) |
+| It is pleasant. | Āl'hādadāyaka havā āhē. | आल्हाददायक हवा आहे. | [▶](../audio/book2-MR-SOUND-0317.mp3) |
 
 ---
 
 ## Asking About Weather
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| What is the weather like today? | Āja havāmāna kasē āhē? | आज हवामान कसे आहे? |
-| It is cold today. | Āja thaṇḍī āhē. | आज थंडी आहे. |
-| It is warm today. | Āja garamī āhē. | आज गरमी आहे. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-0318.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| What is the weather like today? | Āja havāmāna kasē āhē? | आज हवामान कसे आहे? | [▶](../audio/book2-MR-SOUND-0318.mp3) |
+| It is cold today. | Āja thaṇḍī āhē. | आज थंडी आहे. | [▶](../audio/book2-MR-SOUND-0319.mp3) |
+| It is warm today. | Āja garamī āhē. | आज गरमी आहे. | [▶](../audio/book2-MR-SOUND-0320.mp3) |
 
 ---
 

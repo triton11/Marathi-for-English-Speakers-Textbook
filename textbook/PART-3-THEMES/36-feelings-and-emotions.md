@@ -8,83 +8,69 @@ This chapter covers vocabulary and phrases for expressing emotions, feelings, an
 
 ## Feelings (Lesson 57)
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| Feelings | bhāvanā | भावना |
-
-<audio controls><source src="../audio/book2-MR-SOUND-1102.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| Feelings | bhāvanā | भावना | [▶](../audio/book2-MR-SOUND-1102.mp3) |
 
 ---
 
 ## Wanting / Desire
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| to feel like / want to | icchā hōṇē | इच्छा होणे |
-| We feel like. / We want to. | āmacī icchā āhē. | आमची इच्छा आहे. |
-| We don't feel like. / We don't want to. | Āmacī icchā nāhī. | आमची इच्छा नाही. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-1103.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| to feel like / want to | icchā hōṇē | इच्छा होणे | [▶](../audio/book2-MR-SOUND-1103.mp3) |
+| We feel like. / We want to. | āmacī icchā āhē. | आमची इच्छा आहे. | [▶](../audio/book2-MR-SOUND-1104.mp3) |
+| We don't feel like. / We don't want to. | Āmacī icchā nāhī. | आमची इच्छा नाही. | [▶](../audio/book2-MR-SOUND-1105.mp3) |
 
 ---
 
 ## Fear
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| to be afraid | Ghābaraṇē | घाबरणे |
-| I'm afraid. | malā bhītī vāṭata āhē. | मला भीती वाटत आहे. |
-| I am not afraid. | Malā bhītī vāṭata nāhī. | मला भीती वाटत नाही. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-1106.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| to be afraid | Ghābaraṇē | घाबरणे | [▶](../audio/book2-MR-SOUND-1106.mp3) |
+| I'm afraid. | malā bhītī vāṭata āhē. | मला भीती वाटत आहे. | [▶](../audio/book2-MR-SOUND-1107.mp3) |
+| I am not afraid. | Malā bhītī vāṭata nāhī. | मला भीती वाटत नाही. | [▶](../audio/book2-MR-SOUND-1108.mp3) |
 
 ---
 
 ## Having Time
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| to have time | Vēḷa asaṇē | वेळ असणे |
-| He has time. | tyācyājavaḷa vēḷa āhē. | त्याच्याजवळ वेळ आहे. |
-| He has no time. | Tyācyājavaḷa vēḷa nāhī. | त्याच्याजवळ वेळ नाही. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-1109.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| to have time | Vēḷa asaṇē | वेळ असणे | [▶](../audio/book2-MR-SOUND-1109.mp3) |
+| He has time. | tyācyājavaḷa vēḷa āhē. | त्याच्याजवळ वेळ आहे. | [▶](../audio/book2-MR-SOUND-1110.mp3) |
+| He has no time. | Tyācyājavaḷa vēḷa nāhī. | त्याच्याजवळ वेळ नाही. | [▶](../audio/book2-MR-SOUND-1111.mp3) |
 
 ---
 
 ## Boredom
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| to be bored | Kaṇṭāḷā yēṇē | कंटाळा येणे |
-| She is bored. | tī kaṇṭāḷalī āhē. | ती कंटाळली आहे. |
-| She is not bored. | Tī kaṇṭāḷalēlī nāhī. | ती कंटाळलेली नाही. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-1112.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| to be bored | Kaṇṭāḷā yēṇē | कंटाळा येणे | [▶](../audio/book2-MR-SOUND-1112.mp3) |
+| She is bored. | tī kaṇṭāḷalī āhē. | ती कंटाळली आहे. | [▶](../audio/book2-MR-SOUND-1113.mp3) |
+| She is not bored. | Tī kaṇṭāḷalēlī nāhī. | ती कंटाळलेली नाही. | [▶](../audio/book2-MR-SOUND-1114.mp3) |
 
 ---
 
 ## Hunger
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| to be hungry | Bhūka lāgaṇē | भूक लागणे |
-| Are you hungry? | tumhānlā bhūka lāgalī āhē kā? | तुम्हांला भूक लागली आहे का? |
-| Aren't you hungry? | Tumhānlā bhūka lāgalēlī nāhī kā? | तुम्हांला भूक लागलेली नाही का? |
-
-<audio controls><source src="../audio/book2-MR-SOUND-1115.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| to be hungry | Bhūka lāgaṇē | भूक लागणे | [▶](../audio/book2-MR-SOUND-1115.mp3) |
+| Are you hungry? | tumhānlā bhūka lāgalī āhē kā? | तुम्हांला भूक लागली आहे का? | [▶](../audio/book2-MR-SOUND-1116.mp3) |
+| Aren't you hungry? | Tumhānlā bhūka lāgalēlī nāhī kā? | तुम्हांला भूक लागलेली नाही का? | [▶](../audio/book2-MR-SOUND-1117.mp3) |
 
 ---
 
 ## Thirst
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| to be thirsty | Tahāna lāgaṇē | तहान लागणे |
-| They are thirsty. | tyānnā tahāna lāgalī āhē. | त्यांना तहान लागली आहे. |
-| They are not thirsty. | Tyānnā tahāna lāgalēlī nāhī. | त्यांना तहान लागलेली नाही. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-1118.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| to be thirsty | Tahāna lāgaṇē | तहान लागणे | [▶](../audio/book2-MR-SOUND-1118.mp3) |
+| They are thirsty. | tyānnā tahāna lāgalī āhē. | त्यांना तहान लागली आहे. | [▶](../audio/book2-MR-SOUND-1119.mp3) |
+| They are not thirsty. | Tyānnā tahāna lāgalēlī nāhī. | त्यांना तहान लागलेली नाही. | [▶](../audio/book2-MR-SOUND-1120.mp3) |
 
 ---
 

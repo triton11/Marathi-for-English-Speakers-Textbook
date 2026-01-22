@@ -8,56 +8,48 @@ This chapter covers vocabulary for common animals you might see at a zoo, along 
 
 ## At the Zoo (Lesson 44)
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| At the zoo | prāṇīsaṅgrahālayāta | प्राणीसंग्रहालयात |
-| The zoo is there. | prāṇīsaṅgrahālaya tithē āhē. | प्राणीसंग्रहालय तिथे आहे. |
-| The giraffes are there. | Tithē jirāpha āhēta. | तिथे जिराफ आहेत. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-0842.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| At the zoo | prāṇīsaṅgrahālayāta | प्राणीसंग्रहालयात | [▶](../audio/book2-MR-SOUND-0842.mp3) |
+| The zoo is there. | prāṇīsaṅgrahālaya tithē āhē. | प्राणीसंग्रहालय तिथे आहे. | [▶](../audio/book2-MR-SOUND-0843.mp3) |
+| The giraffes are there. | Tithē jirāpha āhēta. | तिथे जिराफ आहेत. | [▶](../audio/book2-MR-SOUND-0844.mp3) |
 
 ---
 
 ## Asking "Where are...?"
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| Where are the bears? | Asvalē kuṭhē āhēta? | अस्वले कुठे आहेत? |
-| Where are the elephants? | Hattī kuṭhē āhēta? | हत्ती कुठे आहेत? |
-| Where are the snakes? | Sāpa kuṭhē āhēta? | साप कुठे आहेत? |
-| Where are the lions? | Sinha kuṭhē āhēta? | सिंह कुठे आहेत? |
-| Where are the penguins? | Pēṅgvina kuṭhē āhēta? | पेंग्विन कुठे आहेत? |
-| Where are the kangaroos? | Kāṅgāru kuṭhē āhēta? | कांगारु कुठे आहेत? |
-| Where are the rhinos? | Gēṇḍē kuṭhē āhēta? | गेंडे कुठे आहेत? |
-| Where are the camels? | Ūṇṭa kuṭhē āhēta? | ऊंट कुठे आहेत? |
-
-<audio controls><source src="../audio/book2-MR-SOUND-0845.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| Where are the bears? | Asvalē kuṭhē āhēta? | अस्वले कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0845.mp3) |
+| Where are the elephants? | Hattī kuṭhē āhēta? | हत्ती कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0846.mp3) |
+| Where are the snakes? | Sāpa kuṭhē āhēta? | साप कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0847.mp3) |
+| Where are the lions? | Sinha kuṭhē āhēta? | सिंह कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0848.mp3) |
+| Where are the penguins? | Pēṅgvina kuṭhē āhēta? | पेंग्विन कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0855.mp3) |
+| Where are the kangaroos? | Kāṅgāru kuṭhē āhēta? | कांगारु कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0856.mp3) |
+| Where are the rhinos? | Gēṇḍē kuṭhē āhēta? | गेंडे कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0857.mp3) |
+| Where are the camels? | Ūṇṭa kuṭhē āhēta? | ऊंट कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0858.mp3) |
 
 ---
 
 ## More Animals
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| Where are the gorillas and the zebras? | Gōrilā āṇi jhēbrā kuṭhē āhēta? | गोरिला आणि झेब्रा कुठे आहेत? |
-| Where are the tigers and the crocodiles? | Vāgha āṇi magarī kuṭhē āhēta? | वाघ आणि मगरी कुठे आहेत? |
-
-<audio controls><source src="../audio/book2-MR-SOUND-0859.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| Where are the gorillas and the zebras? | Gōrilā āṇi jhēbrā kuṭhē āhēta? | गोरिला आणि झेब्रा कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0859.mp3) |
+| Where are the tigers and the crocodiles? | Vāgha āṇi magarī kuṭhē āhēta? | वाघ आणि मगरी कुठे आहेत? | [▶](../audio/book2-MR-SOUND-0860.mp3) |
 
 ---
 
 ## At the Zoo - Practical Phrases
 
-| English | Phonetic | Marathi |
-|---------|----------|---------|
-| I have a camera. | Mājhyājavaḷa kĕmērā āhē. | माझ्याजवळ कॅमेरा आहे. |
-| I also have a video camera. | Mājhyājavaḷa vhiḍi'ō kĕmērāpaṇa āhē. | माझ्याजवळ व्हिडिओ कॅमेरापण आहे. |
-| Where can I find a battery? | Bĕṭarī kuṭhē āhē? | बॅटरी कुठे आहे? |
-| Where is the toilet / restroom? | Śaucālaya kuṭhē āhē? | शौचालय कुठे आहे? |
-| There is a café over there. | Tithē ēka kĕphē āhē. | तिथे एक कॅफे आहे. |
-| There is a restaurant over there. | Tithē ēka rēsṭŏranṭa āhē. | तिथे एक रेस्टॉरन्ट आहे. |
-
-<audio controls><source src="../audio/book2-MR-SOUND-0849.mp3" type="audio/mpeg"></audio>
+| English | Phonetic | Marathi | 🔊 |
+|---------|----------|---------|-----|
+| I have a camera. | Mājhyājavaḷa kĕmērā āhē. | माझ्याजवळ कॅमेरा आहे. | [▶](../audio/book2-MR-SOUND-0849.mp3) |
+| I also have a video camera. | Mājhyājavaḷa vhiḍi'ō kĕmērāpaṇa āhē. | माझ्याजवळ व्हिडिओ कॅमेरापण आहे. | [▶](../audio/book2-MR-SOUND-0850.mp3) |
+| Where can I find a battery? | Bĕṭarī kuṭhē āhē? | बॅटरी कुठे आहे? | [▶](../audio/book2-MR-SOUND-0851.mp3) |
+| Where is the toilet / restroom? | Śaucālaya kuṭhē āhē? | शौचालय कुठे आहे? | [▶](../audio/book2-MR-SOUND-0852.mp3) |
+| There is a café over there. | Tithē ēka kĕphē āhē. | तिथे एक कॅफे आहे. | [▶](../audio/book2-MR-SOUND-0853.mp3) |
+| There is a restaurant over there. | Tithē ēka rēsṭŏranṭa āhē. | तिथे एक रेस्टॉरन्ट आहे. | [▶](../audio/book2-MR-SOUND-0854.mp3) |
 
 ---
 
