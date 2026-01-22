@@ -1,0 +1,151 @@
+site_name: Learn Marathi
+site_description: A comprehensive Marathi textbook for English speakers
+site_author: Marathi Textbook Project
+site_url: https://yourusername.github.io/MarathiTextbook/
+
+# Documentation directory
+docs_dir: textbook
+
+# Theme configuration
+theme:
+  name: material
+  language: en
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.tabs.link
+    - toc.integrate
+  
+  font:
+    text: Noto Sans
+    code: Noto Sans Mono
+  
+  icon:
+    logo: material/book-open-variant
+
+# Additional CSS for Devanagari fonts
+extra_css:
+  - stylesheets/extra.css
+
+# JavaScript for inline audio player
+extra_javascript:
+  - javascripts/audio.js
+
+# Navigation structure
+nav:
+  - Home: index.md
+  
+  - Part 1 - Foundations:
+    - Overview: 00-introduction.md
+    - 1. Devanagari Script: PART-1-FOUNDATIONS/01-devanagari-script.md
+    - 2. Pronunciation Guide: PART-1-FOUNDATIONS/02-pronunciation-guide.md
+    - 3. Sentence Structure (SOV): PART-1-FOUNDATIONS/03-sentence-structure-sov.md
+  
+  - Part 2 - Grammar:
+    - 4. Pronouns & Three Genders: PART-2-GRAMMAR/04-pronouns-and-three-genders.md
+    - 5. Inclusive vs Exclusive "We": PART-2-GRAMMAR/05-inclusive-exclusive-we.md
+    - 6. Verb "To Be" (āhē): PART-2-GRAMMAR/06-verb-to-be-aahe.md
+    - 7. Possessives: PART-2-GRAMMAR/07-possessives.md
+    - 8. Numbers 1-100: PART-2-GRAMMAR/08-numbers-1-to-100.md
+    - 9. Adjectives & Agreement: PART-2-GRAMMAR/09-adjectives-and-agreement.md
+    - 10. Present Tense Verbs: PART-2-GRAMMAR/10-verbs-present-tense.md
+    - 11. Past Tense Verbs: PART-2-GRAMMAR/11-verbs-past-tense.md
+    - 12. Question Words: PART-2-GRAMMAR/12-question-words.md
+    - 13. Negation: PART-2-GRAMMAR/13-negation.md
+    - 14. Commands & Imperatives: PART-2-GRAMMAR/14-commands-imperatives.md
+    - 15. Postpositions & Cases: PART-2-GRAMMAR/15-postpositions-and-cases.md
+    - 16. Conjunctions: PART-2-GRAMMAR/16-conjunctions.md
+    - 17. Comparisons: PART-2-GRAMMAR/17-comparisons.md
+    - 18. Adverbs: PART-2-GRAMMAR/18-adverbs.md
+  
+  - Part 3 - Themes:
+    - 19. Greetings & Introductions: PART-3-THEMES/19-greetings-and-introductions.md
+    - 20. Family & Relationships: PART-3-THEMES/20-family-and-relationships.md
+    - 21. Countries & Languages: PART-3-THEMES/21-countries-and-languages.md
+    - 22. Food & Restaurants: PART-3-THEMES/22-food-and-restaurants.md
+    - 23. Shopping & Prices: PART-3-THEMES/23-shopping-and-prices.md
+    - 24. Travel & Directions: PART-3-THEMES/24-travel-and-directions.md
+    - 25. Hotel & Accommodation: PART-3-THEMES/25-hotel-and-accommodation.md
+    - 26. Nature & Places: PART-3-THEMES/26-nature-and-places.md
+    - 27. Work & Professions: PART-3-THEMES/27-work-and-professions.md
+    - 28. Time & Schedule: PART-3-THEMES/28-time-and-schedule.md
+    - 29. Health & Body: PART-3-THEMES/29-health-and-body.md
+    - 30. Common Expressions: PART-3-THEMES/30-common-expressions.md
+    - 31. School & Learning: PART-3-THEMES/31-school-and-learning.md
+    - 32. Animals (At the Zoo): PART-3-THEMES/32-animals-at-the-zoo.md
+    - 33. Sports & Activities: PART-3-THEMES/33-sports-and-activities.md
+    - 34. Entertainment & Going Out: PART-3-THEMES/34-entertainment-and-going-out.md
+    - 35. Colors: PART-3-THEMES/35-colors.md
+    - 36. Feelings & Emotions: PART-3-THEMES/36-feelings-and-emotions.md
+    - 37. Home & Housework: PART-3-THEMES/37-home-and-housework.md
+    - 38. Banking & Post Office: PART-3-THEMES/38-banking-and-post-office.md
+    - 39. Weather & Seasons: PART-3-THEMES/39-weather-and-seasons.md
+    - 40. City Life & Sightseeing: PART-3-THEMES/40-city-life-and-sightseeing.md
+  
+  - Appendix:
+    - Vocabulary Index: appendix-vocabulary-index.md
+
+# Markdown extensions
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html
+  - def_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# Plugins
+plugins:
+  - search:
+      lang: en
+      separator: '[\s\-\.]+'
+  - minify:
+      minify_html: true
+
+# Validation - ignore audio link warnings
+validation:
+  links:
+    not_found: info
+
+# Extra configuration
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/yourusername/MarathiTextbook
+  
+  generator: false
+
+# Copyright
+copyright: Copyright &copy; 2026 Learn Marathi Textbook

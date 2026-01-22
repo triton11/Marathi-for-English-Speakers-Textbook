@@ -1,0 +1,128 @@
+/* Import Noto Sans Devanagari for proper Marathi rendering */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+
+/* Apply Devanagari font to Marathi text */
+:root {
+  --md-text-font: "Noto Sans", "Noto Sans Devanagari", sans-serif;
+}
+
+/* Ensure tables display Devanagari properly */
+table {
+  font-family: "Noto Sans", "Noto Sans Devanagari", sans-serif;
+}
+
+/* Style for Marathi text in tables */
+td:nth-child(2), 
+td:nth-child(3) {
+  font-family: "Noto Sans Devanagari", "Noto Sans", sans-serif;
+  font-size: 1.05em;
+}
+
+/* Hero section styling */
+.hero {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.hero h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+/* Audio link styling */
+a[href$=".mp3"] {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  background-color: var(--md-accent-fg-color--transparent);
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+a[href$=".mp3"]:hover {
+  background-color: var(--md-accent-fg-color);
+  color: white;
+}
+
+/* Better table styling */
+.md-typeset table:not([class]) {
+  font-size: 0.85rem;
+  border-collapse: collapse;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--md-primary-fg-color);
+  color: white;
+  font-weight: 600;
+}
+
+.md-typeset table:not([class]) td,
+.md-typeset table:not([class]) th {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--md-typeset-table-color);
+}
+
+.md-typeset table:not([class]) tr:nth-child(even) {
+  background-color: var(--md-default-bg-color--light);
+}
+
+/* Phonetic text styling - slightly different color */
+td:first-child {
+  font-style: italic;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Grid cards for homepage */
+.grid.cards > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.grid.cards > ul > li {
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.grid.cards > ul > li:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+/* Larger icons in cards */
+.grid.cards .lg {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Practice section highlighting */
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
+  border-color: var(--md-accent-fg-color);
+}
+
+/* Blockquote styling for examples */
+.md-typeset blockquote {
+  border-left: 4px solid var(--md-accent-fg-color);
+  background-color: var(--md-accent-fg-color--transparent);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 76.25em) {
+  .md-typeset table:not([class]) {
+    font-size: 0.8rem;
+  }
+  
+  .md-typeset table:not([class]) td,
+  .md-typeset table:not([class]) th {
+    padding: 0.5rem 0.75rem;
+  }
+}
